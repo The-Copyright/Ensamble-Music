@@ -30,7 +30,7 @@ Un reproductor de música para Windows, hecho en Rust nativo: sin navegador por 
 
 **Nico:** ¿Se salta los pagos de YouTube?
 
-**Lilia:** No entra con ninguna cuenta ni está pensada para abrir lo que es solo para Premium. Pero insiste: si YouTube no le da la canción, prueba hasta con tres identidades de aplicaciones de Apple. Si todas reciben un rechazo, descansa de 1 a 15 minutos. Tampoco ves los anuncios de YouTube, y eso también va contra sus condiciones.
+**Lilia:** No entra con ninguna cuenta ni está pensada para abrir lo que es solo para Premium. Pero insiste: si YouTube no le da la canción, se vuelve a presentar como otras aplicaciones distintas, una tras otra. Si todas reciben un rechazo, descansa de 1 a 15 minutos. Tampoco ves los anuncios de YouTube, y eso también va contra sus condiciones.
 
 **Nico:** ¿Me espía?
 
