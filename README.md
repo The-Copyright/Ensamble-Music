@@ -2,63 +2,66 @@
 
 Un reproductor de música para Windows, hecho en Rust nativo: sin navegador por dentro, sin HTML y sin JavaScript.
 
-**Versión 0.9.5, en desarrollo.** Se usa a diario, pero todavía cambia y hay cosas sin probar. Aquí abajo está lo que hace, lo que no hace y lo que conviene saber antes de usarlo.
-
-**Aquí solo está la presentación.** El código y el instalador todavía no están publicados.
-
 ![Pantalla de inicio](docs/inicio.png)
 
-> Las capturas usan canciones, artistas y portadas inventados.
+**Versión 0.9.5, en desarrollo.** Se usa a diario, pero todavía cambia y hay cosas sin probar. Aquí solo está la presentación: el código y el instalador todavía no están publicados.
 
-## La charla
+> Las capturas son de la aplicación real, con canciones, artistas y portadas inventados.
 
-*Una conversación inventada entre Nico, que pregunta, y Lilia, la mascota de Ensamble, que contesta. No son opiniones de usuarios reales.*
+## Así se ve
 
-**Nico:** A ver, ¿otro reproductor de música? ¿Qué tiene este?
+### La letra, palabra por palabra
 
-**Lilia:** Toca la música que ya tienes en tu PC, con letra que se ilumina palabra por palabra, karaoke, ecualizador, audio 3D para audífonos y un mini reproductor. Y es nativo: no lleva un navegador escondido.
+Se ilumina mientras suena la canción. Puedes tocar un verso para saltar a él, ver la pronunciación o la traducción y elegir entre 12 animaciones.
 
-**Nico:** ¿Con qué archivos puede?
+![Reproductor con la letra al lado](docs/letra.png)
 
-**Lilia:** MP3, FLAC, M4A, OGG, WAV, AIFF y ALAC los lee por su cuenta. Opus, WMA, WebM y MKV los lee con ayuda de Windows, así que dependen de lo que tu Windows sepa abrir.
+### Karaoke
 
-**Nico:** ¿Y si no tengo la canción?
+Un verso a la vez, en grande, con un botón para bajar la voz.
 
-**Lilia:** Puede buscarla en YouTube Music y reproducirla. Pero eso te lo cuento sin adornos: **las condiciones de YouTube no lo permiten**, y para lograrlo Ensamble se presenta ante YouTube como si fuera otra aplicación. Puede dejar de funcionar cualquier día.
+![Karaoke con un verso en grande](docs/karaoke.png)
 
-**Nico:** Uf. ¿Y si no quiero eso?
+### Audio 3D para audífonos
 
-**Lilia:** En Ajustes puedes apagar «Canciones completas en Explorar» y «Reproducción automática». Si además no buscas canciones en internet, te quedas con tu propia música.
+Arrastras la música alrededor de tu cabeza y eliges el lugar: estudio, sala, concierto o aire libre.
 
-**Nico:** ¿Se salta los pagos de YouTube?
+![Audio 3D con las bocinas virtuales](docs/audio-3d.png)
 
-**Lilia:** No entra con ninguna cuenta ni está pensada para abrir lo que es solo para Premium. Pero insiste: si YouTube no le da la canción, se vuelve a presentar como otras aplicaciones distintas, una tras otra. Si todas reciben un rechazo, descansa de 1 a 15 minutos. Tampoco ves los anuncios de YouTube, y eso también va contra sus condiciones.
+### Ecualizador
 
-**Nico:** ¿Me espía?
+Diez bandas, ajustes ya preparados y un modo inteligente que corrige un poco cada canción.
 
-**Lilia:** No lleva telemetría ni anuncios. Como el código aún no está publicado, de momento eso no lo puedes comprobar tú. Lo que sí hace es hablar con internet para buscar letras, portadas y canciones. La lista completa está en [Qué sale de tu PC](#qué-sale-de-tu-pc).
+![Ecualizador de 10 bandas](docs/sonido.png)
 
-**Nico:** ¿Funciona en Mac o Linux?
+### Tu música, clara u oscura
 
-**Lilia:** No. Usa muchas piezas propias de Windows, y solo se ha probado en Windows 11.
+| Inicio en claro | Canciones |
+|---|---|
+| ![Inicio en modo claro](docs/claro.png) | ![Lista de canciones](docs/canciones.png) |
 
-**Nico:** Al instalarlo, Windows me va a decir «editor desconocido», ¿verdad?
+| Apariencia | Tema Minimalista |
+|---|---|
+| ![Ajustes de apariencia](docs/apariencia.png) | ![Un álbum en el tema Minimalista](docs/minimalista.png) |
 
-**Lilia:** Sí. El instalador todavía no está firmado, porque eso requiere un certificado. De todos modos, aquí todavía no hay nada que descargar.
+### Mini reproductor
 
-**Nico:** ¿Y está terminado?
+Flota sobre las demás ventanas. Hay seis estilos:
 
-**Lilia:** No. Hay funciones hechas que nadie ha probado aún con una cuenta o un aparato real. Están en [Hecho, pero sin confirmar](#hecho-pero-sin-confirmar).
+![Los seis estilos del mini reproductor](docs/mini.png)
 
-**Nico:** Gracias por no venderme humo.
+### Tarjetas de letra
 
-**Lilia:** Mejor que lo sepas por mí que por un error.
+Eliges hasta seis versos y sale una imagen para guardar o copiar.
+
+![Crear una tarjeta con un trozo de la letra](docs/tarjeta.png)
 
 ## Lo que hace
 
 | | |
 |---|---|
 | **Tu música** | Carpetas del PC, álbumes, artistas, favoritas, listas, cola y búsqueda sin acentos |
+| **Formatos** | MP3, FLAC, M4A, OGG, WAV, AIFF y ALAC. Opus, WMA, WebM y MKV, si tu Windows sabe abrirlos |
 | **Letra** | Sincronizada por palabra, pronunciación, traducción, 12 animaciones, karaoke y letra flotante |
 | **Sonido** | Ecualizador de 10 bandas, audio 3D para audífonos, volumen parejo, fundido entre canciones, velocidad y tono |
 | **Aspecto** | Claro y oscuro, tres temas (Ensamble, Minimalista y Miku) y mini reproductor con seis estilos |
@@ -67,15 +70,21 @@ Un reproductor de música para Windows, hecho en Rust nativo: sin navegador por 
 | **Extras** | Resumen de lo que escuchas, tarjetas de letra, Estudio para creadores y enlace con el teléfono |
 | **Idiomas** | Español, inglés y portugués |
 
-![Reproductor con letra](docs/letra.png)
-
-![Ecualizador de 10 bandas](docs/sonido.png)
-
 La lista detallada, etapa por etapa, está en [FUNCIONES.md](FUNCIONES.md). Son notas de trabajo: nombran archivos que no están publicados.
+
+## Lo que conviene saber
+
+**YouTube Music.** Si no tienes una canción, Ensamble puede buscarla y reproducirla desde ahí. **Las condiciones de YouTube no lo permiten.** Para lograrlo, Ensamble se presenta como otras aplicaciones; si una recibe un rechazo, prueba con otra, y si todas lo reciben, descansa de 1 a 15 minutos. No entra con ninguna cuenta, no está pensada para abrir lo que es solo para Premium y no muestra los anuncios de YouTube. Puede dejar de funcionar cualquier día.
+
+**Si no quieres usar YouTube,** apaga en Ajustes «Canciones completas en Explorar» y «Reproducción automática», y no busques canciones en internet. Tu propia música sigue igual.
+
+**Privacidad.** No lleva telemetría ni anuncios. Como el código aún no está publicado, de momento no puedes comprobarlo por tu cuenta. Sí habla con internet para buscar letras, portadas y canciones: mira [Qué sale de tu PC](#qué-sale-de-tu-pc).
+
+**Instalador sin firmar.** Cuando se publique, Windows avisará de «editor desconocido» mientras no haya un certificado.
 
 ## Lo que no hace
 
-- No funciona en Mac ni en Linux.
+- No funciona en Mac ni en Linux. Solo se ha probado en Windows 11.
 - No reproduce Spotify: solo trae los nombres de tus listas y busca esas canciones en otro lado.
 - No manda música a AirPlay ni a Chromecast.
 - No tiene salas para escuchar en grupo, Last.fm ni podcasts.
