@@ -41,11 +41,11 @@ Sacado de `capturas/`, de la interfaz 0.9.3 recuperada y del código 0.9.0.
 - [x] Teclas multimedia y panel de Windows; atajos desde cualquier programa (Ctrl + Alt)
 - [x] Controles y avance en la barra de tareas; seguir sonando en la bandeja al cerrar
 - [x] Mini reproductor (Ctrl + M): Isla Apple, Cristal líquido, HyperOS, Barra, Letra, Tarjeta; barras al ritmo
-- [x] Modo juego automático, Discord (falta verlo en un Discord real), color del fondo de Windows
+- [x] Modo juego automático, Discord (visto en un Discord real), color del fondo de Windows
 - [x] Iniciar sesión / crear cuenta (API propia de Ensamble, sesión por token)
 - [x] Canciones de Ensamble: escuchar en Original o Ligera, descargar, descargar favoritas solas
 - [x] Portadas vivas y letras de Ensamble, también para la música del PC (vídeo, GIF, 8 efectos, figura encima, color y estilo de letra)
-- [x] Enlace con el teléfono: emparejar con código, pasar canciones en los dos sentidos, seguir escuchando de un equipo a otro (falta probarlo con un teléfono real)
+- [x] Enlace con el teléfono: emparejar con código, pasar canciones en los dos sentidos, seguir escuchando de un equipo a otro (probado con un teléfono real)
 - [x] Copia de seguridad y restaurar favoritas y listas (mismo archivo que el teléfono)
 - [x] Traer favoritas, listas e historial de la 0.9.3 (las de Ensamble ya suenan; las de YouTube se guardan)
 - [x] Comentarios y ayuda con capturas (falta mandar uno de verdad); términos y privacidad

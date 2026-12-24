@@ -119,16 +119,22 @@ Son medidas cortas, de unos 12 segundos, en un solo equipo y con otros programas
 - No se actualiza sola.
 - No quita la voz a la perfección en el karaoke: la baja, y el resultado depende de la grabación.
 
+## Confirmado en uso real
+
+El autor de Ensamble ya los probó fuera de las pruebas automáticas:
+
+- El enlace con un teléfono real.
+- La canción que suena, a la vista en Discord.
+- El audio 3D con audífonos.
+
 ## Hecho, pero sin confirmar
 
 Está programado, pero falta probarlo de verdad:
 
-- El enlace con un teléfono real.
 - Entrar con una cuenta real de Spotify y de ListenBrainz.
-- Verlo dentro de Discord.
 - Publicar desde el Estudio con una cuenta real.
 - Enviar un comentario desde la aplicación.
-- El audio 3D y el ecualizador inteligente se revisaron con mediciones; falta la opinión de más oídos.
+- El ecualizador inteligente se revisó con mediciones; falta la opinión de más oídos.
 
 **La cuenta de Google** necesita una llave propia de la aplicación. En una versión hecha sin ella, ese botón avisa de que no puede conectarse.
 
