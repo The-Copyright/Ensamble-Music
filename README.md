@@ -121,7 +121,7 @@ Son medidas cortas, de unos 12 segundos, en un solo equipo y con otros programas
 
 ## Confirmado en uso real
 
-El autor de Ensamble ya los probó fuera de las pruebas automáticas:
+Ya se usaron de verdad, fuera de las pruebas automáticas:
 
 - El enlace con un teléfono real.
 - La canción que suena, a la vista en Discord.
