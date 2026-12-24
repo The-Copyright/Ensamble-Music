@@ -4,6 +4,8 @@ Un reproductor de música para Windows, hecho en Rust nativo: sin navegador por 
 
 **Versión 0.9.5, en desarrollo.** Se usa a diario, pero todavía cambia y hay cosas sin probar. Aquí abajo está lo que hace, lo que no hace y lo que conviene saber antes de usarlo.
 
+**Aquí solo está la presentación.** El código y el instalador todavía no están publicados.
+
 ![Pantalla de inicio](docs/inicio.png)
 
 > Las capturas usan canciones, artistas y portadas inventados.
@@ -34,7 +36,7 @@ Un reproductor de música para Windows, hecho en Rust nativo: sin navegador por 
 
 **Nico:** ¿Me espía?
 
-**Lilia:** No encontrarás telemetría ni anuncios en el código. Pero sí habla con internet para buscar letras, portadas y canciones. La lista completa está en [Qué sale de tu PC](#qué-sale-de-tu-pc).
+**Lilia:** No lleva telemetría ni anuncios. Como el código aún no está publicado, de momento eso no lo puedes comprobar tú. Lo que sí hace es hablar con internet para buscar letras, portadas y canciones. La lista completa está en [Qué sale de tu PC](#qué-sale-de-tu-pc).
 
 **Nico:** ¿Funciona en Mac o Linux?
 
@@ -42,7 +44,7 @@ Un reproductor de música para Windows, hecho en Rust nativo: sin navegador por 
 
 **Nico:** Al instalarlo, Windows me va a decir «editor desconocido», ¿verdad?
 
-**Lilia:** Sí. El instalador todavía no está firmado, porque eso requiere un certificado. Si no te da confianza, el código está aquí: léelo y compílalo tú.
+**Lilia:** Sí. El instalador todavía no está firmado, porque eso requiere un certificado. De todos modos, aquí todavía no hay nada que descargar.
 
 **Nico:** ¿Y está terminado?
 
@@ -69,7 +71,7 @@ Un reproductor de música para Windows, hecho en Rust nativo: sin navegador por 
 
 ![Ecualizador de 10 bandas](docs/sonido.png)
 
-La lista detallada, etapa por etapa, está en [FUNCIONES.md](FUNCIONES.md).
+La lista detallada, etapa por etapa, está en [FUNCIONES.md](FUNCIONES.md). Son notas de trabajo: nombran archivos que no están publicados.
 
 ## Lo que no hace
 
@@ -92,7 +94,7 @@ Está programado, pero falta probarlo de verdad:
 - Enviar un comentario desde la aplicación.
 - El audio 3D y el ecualizador inteligente se revisaron con mediciones; falta la opinión de más oídos.
 
-**La cuenta de Google** necesita una llave que no está en este repositorio. Si compilas el código tal cual, ese botón te avisará de que no puede conectarse.
+**La cuenta de Google** necesita una llave propia de la aplicación. En una versión hecha sin ella, ese botón avisa de que no puede conectarse.
 
 ## Qué sale de tu PC
 
@@ -110,23 +112,9 @@ Como en cualquier conexión, cada servicio ve también tu dirección IP. Las fue
 
 Tu historial y tu resumen se guardan en tu PC. La sesión y los accesos a otros servidores se guardan cifrados con tu usuario de Windows.
 
-El servidor de Ensamble no forma parte de este repositorio.
+## Pruebas
 
-## Compilarlo
-
-Necesitas Windows y [Rust](https://rustup.rs) con las herramientas de C++ de Visual Studio.
-
-```powershell
-cargo build --release
-```
-
-La aplicación queda en `target\release\ensamble.exe`. Para las pruebas:
-
-```powershell
-cargo test
-```
-
-El 24 de diciembre de 2026 pasaron 189 y ninguna falló. Otras 34 se omiten porque piden internet, archivos reales o que alguien mire el resultado.
+El 24 de diciembre de 2026 pasaron 189 pruebas automáticas y ninguna falló. Otras 34 se omiten porque piden internet, archivos reales o que alguien mire el resultado.
 
 ## Dibujos y créditos
 
@@ -140,10 +128,10 @@ El tema Miku usa dibujos de otras personas, publicados en piapro:
 | [初音ミクV6](https://piapro.jp/t/MFtv) | もにた |
 | [初音ミクV6かわいい](https://piapro.jp/t/B3eJ) | ミナ兎 |
 
-Hatsune Miku (初音ミク) es un personaje de Crypton Future Media, INC., usado según la [Piapro Character License](https://piapro.jp/license/pcl/summary), sin fines de lucro. **Estos dibujos no son de Ensamble y no puedes reutilizarlos solo porque estén aquí:** consulta las condiciones de cada autor.
+Hatsune Miku (初音ミク) es un personaje de Crypton Future Media, INC., usado según la [Piapro Character License](https://piapro.jp/license/pcl/summary), sin fines de lucro. **Estos dibujos no son de Ensamble.** No están en este repositorio: los enlaces llevan a la página de cada autor.
 
 Ensamble no es un producto oficial de Crypton, YouTube, Google, Apple, Spotify, Deezer, Discord ni de ningún otro servicio mencionado.
 
 ## Licencia
 
-Todavía no se ha elegido una. Mientras tanto puedes leer el código, pero no hay permiso general para copiarlo, modificarlo o redistribuirlo.
+Todavía no se ha elegido una. Mientras tanto, no hay permiso general para copiar, modificar o redistribuir lo que hay aquí.
