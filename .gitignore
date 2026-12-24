@@ -1,0 +1,23 @@
+# Lo que se compila
+/target
+*.exe
+*.pdb
+
+# Respaldos: se quedan en el PC
+/respaldo-*/
+
+# Llaves, certificados y sesiones: nunca se suben
+.env
+.env.*
+google-app.json
+client_secret*.json
+*.pem
+*.key
+*.pfx
+*.p12
+*.dat
+
+# Datos y registros de la aplicación
+*.log
+*.tmp
+*.dañado.json
