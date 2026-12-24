@@ -82,6 +82,33 @@ La lista detallada, etapa por etapa, está en [FUNCIONES.md](FUNCIONES.md). Son 
 
 **Instalador sin firmar.** Cuando se publique, Windows avisará de «editor desconocido» mientras no haya un certificado.
 
+## Rendimiento
+
+Medido el 24 de diciembre de 2026 en un equipo modesto: Intel i3-N305, gráfica integrada y 8 GB de RAM.
+
+| Situación | Procesador | RAM en uso |
+|---|---|---|
+| Abierta, sin música | 0,1 a 0,4 % | unos 230 MB |
+| Minimizada, sin música | 0,1 a 0,2 % | unos 225 MB |
+| Sonando, con la letra a la vista | 0,9 a 1,2 % | 225 a 240 MB |
+| Sonando, con el mini reproductor | 1,3 % | unos 230 MB |
+| **Sonando, en modo juego** | **0,7 %** | **unos 20 MB** |
+
+- **Modo juego:** se activa solo cuando otro programa ocupa toda la pantalla. Ensamble deja de animar y devuelve la memoria que no usa. Windows le sigue reservando unos 165 MB, que puede pasar al disco. Con el modo apagado, en la misma situación, usaba un 1,05 % de procesador y 225 MB.
+- **Arranque:** la ventana se dibuja entre 0,7 y 1,2 segundos después de abrirla.
+- **Biblioteca grande:** leyó 3000 canciones por primera vez en unos 5 segundos. Después, en reposo, ocupaba lo mismo que con 16.
+- **Ocho minutos sonando:** la memoria reservada subió 16 MB en el primer minuto y luego se mantuvo estable.
+- **Tamaño:** la aplicación pesa unos 43 MB y el instalador, 34 MB.
+
+**Lo que se puede mejorar**
+
+- Con la letra animada, la gráfica integrada trabajó alrededor de un 20 %. En reposo baja a 0 %.
+- Minimizar apenas libera RAM.
+
+**Hasta dónde valen estas cifras**
+
+Son medidas cortas, de unos 12 segundos, en un solo equipo y con otros programas abiertos. Las 3000 canciones eran archivos de prueba muy pequeños, así que una biblioteca real tardará más en leerse. El modo juego se probó con una ventana a pantalla completa, no con un juego: no se sabe cuántos FPS se ganan. Tampoco se han medido la batería ni varias horas seguidas.
+
 ## Lo que no hace
 
 - No funciona en Mac ni en Linux. Solo se ha probado en Windows 11.
