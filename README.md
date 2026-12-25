@@ -2,17 +2,23 @@
 
 Un reproductor de música para Windows, hecho en Rust nativo: sin navegador por dentro, sin HTML y sin JavaScript.
 
-![Pantalla de inicio](docs/inicio.png)
+![La letra se enciende en neón, palabra por palabra, mientras suena la canción](docs/letra.gif)
 
 **Versión 0.9.5, en desarrollo.** Se usa a diario, pero todavía cambia y hay cosas sin probar. Aquí solo está la presentación: el código y el instalador todavía no están publicados.
 
-> Las capturas son de la aplicación real, con canciones, artistas y portadas inventados.
+> Todo lo que se ve es la aplicación real. Las canciones, los versos y las portadas son inventados, menos «nuts», de Lil Peep, que aparece sonando en Inicio. Los GIF no llevan sonido.
 
 ## Así se ve
 
+### Inicio
+
+Lo que suena, con ondas que se mueven, y mezclas hechas con tu propia música.
+
+![Inicio con una canción sonando](docs/inicio.gif)
+
 ### La letra, palabra por palabra
 
-Se ilumina mientras suena la canción. Puedes tocar un verso para saltar a él, ver la pronunciación o la traducción y elegir entre 12 animaciones.
+Se ilumina mientras suena la canción. Puedes tocar un verso para saltar a él, ver la pronunciación o la traducción y elegir entre 12 animaciones. La de arriba es Neón, con un color para cada palabra; esta es Suave:
 
 ![Reproductor con la letra al lado](docs/letra.png)
 
@@ -20,7 +26,7 @@ Se ilumina mientras suena la canción. Puedes tocar un verso para saltar a él, 
 
 Un verso a la vez, en grande, con un botón para bajar la voz.
 
-![Karaoke con un verso en grande](docs/karaoke.png)
+![Karaoke con un verso en grande que se enciende](docs/karaoke.gif)
 
 ### Audio 3D para audífonos
 
@@ -90,7 +96,7 @@ Medido el 24 de diciembre de 2026 en un equipo modesto: Intel i3-N305, gráfica 
 |---|---|---|
 | Abierta, sin música | 0,1 a 0,4 % | unos 230 MB |
 | Minimizada, sin música | 0,1 a 0,2 % | unos 225 MB |
-| Sonando, con la letra a la vista | 0,9 a 1,2 % | 225 a 240 MB |
+| Sonando, con el reproductor abierto | 0,9 a 1,2 % | 225 a 240 MB |
 | Sonando, con el mini reproductor | 1,3 % | unos 230 MB |
 | **Sonando, en modo juego** | **0,7 %** | **unos 20 MB** |
 
@@ -102,12 +108,30 @@ Medido el 24 de diciembre de 2026 en un equipo modesto: Intel i3-N305, gráfica 
 
 **Lo que se puede mejorar**
 
-- Con la letra animada, la gráfica integrada trabajó alrededor de un 20 %. En reposo baja a 0 %.
+- Con el reproductor abierto y sonando, la gráfica integrada trabajó alrededor de un 20 %. En reposo baja a 0 %.
 - Minimizar apenas libera RAM.
 
 **Hasta dónde valen estas cifras**
 
-Son medidas cortas, de unos 12 segundos, en un solo equipo y con otros programas abiertos. Las 3000 canciones eran archivos de prueba muy pequeños, así que una biblioteca real tardará más en leerse. El modo juego se probó con una ventana a pantalla completa, no con un juego: no se sabe cuántos FPS se ganan. Tampoco se han medido la batería ni varias horas seguidas.
+Son medidas cortas, de unos 12 segundos, en un solo equipo y con otros programas abiertos. Las 3000 canciones eran archivos de prueba muy pequeños, así que una biblioteca real tardará más en leerse. El modo juego se probó con una ventana a pantalla completa, no con un juego: no se sabe cuántos FPS se ganan. Tampoco se han medido la batería ni varias horas seguidas. Una corrección: antes aquí ponía «con la letra a la vista», pero la canción de prueba pudo no tener letra; esa medida está pendiente de repetir.
+
+## Lo último que se arregló
+
+Del 24 y 25 de diciembre de 2026, lo que más se nota:
+
+- **Bluetooth en modo llamada:** ya no sale ruido con los realces de agudos.
+- **En pausa:** una canción sin portada hacía que la ventana se redibujara sin parar. Ya no.
+- **La cola:** aguanta canciones repetidas, y no se borra si al abrir falta el disco de la música.
+- **Cambios de canción:** si eliges otra mientras una se está abriendo, la primera ya no entra encima.
+- **Letras `.lrc`:** los acentos salen bien aunque el archivo sea antiguo, y el ajuste de tiempo mueve también las palabras.
+- **Servidor de Ensamble:** una canción que no se puede descargar se salta, en vez de detener la cola. Cerrar sesión es inmediato.
+- **Sin internet al abrir:** el catálogo, las favoritas y la sesión se vuelven a pedir solos.
+
+**Fallos que se conocen y siguen ahí:**
+
+- Al abrir Ensamble, el fondo con los colores de la portada a veces se queda negro hasta que cambia la canción.
+- A veces NetEase da la letra de otra canción con el mismo título.
+- Los enlaces cortos de Deezer y Spotify no se reconocen.
 
 ## Lo que no hace
 
